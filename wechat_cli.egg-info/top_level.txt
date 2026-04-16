@@ -1,0 +1,2 @@
+npm
+wechat_cli
